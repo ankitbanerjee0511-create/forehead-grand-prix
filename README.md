@@ -5,7 +5,7 @@ A free browser racing game where the track sits on an absolutely massive cartoon
 **Play it:** https://gamejolt.com/games/forehead-grand-prix/1137770
 
 ## Versions in this repo
-- `index.html` — latest version (v0.2.0), also in `versions/v0.2.0/`
+- `index.html` — latest version (v0.3.0)
 - `versions/v0.1.0/` — the original launch version
 
 Each version is a single self-contained HTML file. Open it in a browser to play.
@@ -15,6 +15,13 @@ Each version is a single self-contained HTML file. Open it in a browser to play.
 - Phone: on-screen steer, brake and BOOST; tap CAMERA to switch view.
 - PC: A/D or arrow keys steer, S/down brake, Shift/Space boost, C camera, Esc/P pause.
 - Chase, first-person and overview cameras, saved progress, music/SFX controls.
+
+## v0.3.0 — chapters, cheat items, trailer intro
+- 4-lane track, full rival field to overtake (4-7 cars per level), position tower + minimap
+- 4 chapters, 20 levels, 4 bosses: Turbo Titan, Vex Volt, Queen Quiff, Emperor Dome
+- Cheat items (bomb, oil, pins, rocket), power-ups (shield, magnet, nitro), daily challenge
+- Realistic cars, car skins, achievements/trophies, second track layout, night/rain themes
+- Rebuilt first-person cockpit and a movie-trailer intro; realistic gear/RPM engine sounds
 
 ## v0.2.0 — the big update
 - Collectible coins hovering above the road, harder to earn, with win and new-record bonuses
@@ -29,6 +36,7 @@ Each version is a single self-contained HTML file. Open it in a browser to play.
 
 ## Roadmap
 - [x] Push the big update live on Game Jolt (v0.2.0, 31 Dec 2026)
+- [x] v0.3.0 chapters update on Game Jolt and GitHub (2 Jan 2027)
 - [ ] Submit to CrazyGames on 10 January 2027 (single-player)
 - [ ] Collect player feedback and best times
 

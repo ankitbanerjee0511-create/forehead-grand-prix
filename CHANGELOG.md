@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.0 — 2 January 2027
+- 4 lanes, 4-7 rival cars to overtake per level, position tower and minimap
+- 4 chapters / 20 levels / 4 bosses (Turbo Titan, Vex Volt, Queen Quiff, Emperor Dome)
+- Cheat items: bomb, oil, pins, rocket; power-ups: shield, magnet, nitro; daily challenge
+- Realistic cars and sounds, car skins, trophies, second track, night/rain themes
+- Rebuilt first-person cockpit; movie-trailer intro; organized tabbed UI
+
 ## v0.2.0 — 31 December 2026
 - Coins on track to collect while driving; bonus coins for wins and new records
 - 10 new cars with ascending level and cost, bought with coins
